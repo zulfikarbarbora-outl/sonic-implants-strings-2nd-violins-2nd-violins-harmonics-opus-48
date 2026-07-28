@@ -1,0 +1,4216 @@
+{
+  "fileCount": 421,
+  "files": [
+    {
+      "filename": "v2hmns1-go-g4-1-g4.opus",
+      "note": 67,
+      "loNote": 67,
+      "hiNote": 67,
+      "rootNote": 67,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-go-g4-1-g4.opus",
+      "note": 67,
+      "loNote": 68,
+      "hiNote": 68,
+      "rootNote": 67,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-go-g4-1-g4.opus",
+      "note": 67,
+      "loNote": 69,
+      "hiNote": 69,
+      "rootNote": 67,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-go-g4-1-g4.opus",
+      "note": 67,
+      "loNote": 70,
+      "hiNote": 70,
+      "rootNote": 67,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-do-d5-1d5.opus",
+      "note": 74,
+      "loNote": 71,
+      "hiNote": 71,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-do-d5-1d5.opus",
+      "note": 74,
+      "loNote": 72,
+      "hiNote": 72,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-do-d5-1d5.opus",
+      "note": 74,
+      "loNote": 73,
+      "hiNote": 73,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-do-d5-1d5.opus",
+      "note": 74,
+      "loNote": 74,
+      "hiNote": 74,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-do-d5-1d5.opus",
+      "note": 74,
+      "loNote": 75,
+      "hiNote": 75,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-do-d5-1d5.opus",
+      "note": 74,
+      "loNote": 76,
+      "hiNote": 76,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-do-d5-1d5.opus",
+      "note": 74,
+      "loNote": 77,
+      "hiNote": 77,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-ao-a5-2-a5.opus",
+      "note": 81,
+      "loNote": 78,
+      "hiNote": 78,
+      "rootNote": 81,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-ao-a5-2-a5.opus",
+      "note": 81,
+      "loNote": 79,
+      "hiNote": 79,
+      "rootNote": 81,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-ao-a5-2-a5.opus",
+      "note": 81,
+      "loNote": 80,
+      "hiNote": 80,
+      "rootNote": 81,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-ao-a5-2-a5.opus",
+      "note": 81,
+      "loNote": 81,
+      "hiNote": 81,
+      "rootNote": 81,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-ao-a5-2-a5.opus",
+      "note": 81,
+      "loNote": 82,
+      "hiNote": 82,
+      "rootNote": 81,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-ao-a5-2-a5.opus",
+      "note": 81,
+      "loNote": 83,
+      "hiNote": 83,
+      "rootNote": 81,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-eo-e6-1-e6.opus",
+      "note": 88,
+      "loNote": 84,
+      "hiNote": 84,
+      "rootNote": 88,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-eo-e6-1-e6.opus",
+      "note": 88,
+      "loNote": 85,
+      "hiNote": 85,
+      "rootNote": 88,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-eo-e6-1-e6.opus",
+      "note": 88,
+      "loNote": 86,
+      "hiNote": 86,
+      "rootNote": 88,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-eo-e6-1-e6.opus",
+      "note": 88,
+      "loNote": 87,
+      "hiNote": 87,
+      "rootNote": 88,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-eo-e6-1-e6.opus",
+      "note": 88,
+      "loNote": 88,
+      "hiNote": 88,
+      "rootNote": 88,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-eo-e6-1-e6.opus",
+      "note": 88,
+      "loNote": 89,
+      "hiNote": 89,
+      "rootNote": 88,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-eo-e6-1-e6.opus",
+      "note": 88,
+      "loNote": 90,
+      "hiNote": 90,
+      "rootNote": 88,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e5-b6-1-b6.opus",
+      "note": 95,
+      "loNote": 91,
+      "hiNote": 91,
+      "rootNote": 95,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e5-b6-1-b6.opus",
+      "note": 95,
+      "loNote": 92,
+      "hiNote": 92,
+      "rootNote": 95,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e5-b6-1-b6.opus",
+      "note": 95,
+      "loNote": 93,
+      "hiNote": 93,
+      "rootNote": 95,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e5-b6-1-b6.opus",
+      "note": 95,
+      "loNote": 94,
+      "hiNote": 94,
+      "rootNote": 95,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e5-b6-1-b6.opus",
+      "note": 95,
+      "loNote": 95,
+      "hiNote": 95,
+      "rootNote": 95,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e5-b6-1-b6.opus",
+      "note": 95,
+      "loNote": 96,
+      "hiNote": 96,
+      "rootNote": 95,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e5-b6-1-b6.opus",
+      "note": 95,
+      "loNote": 97,
+      "hiNote": 97,
+      "rootNote": 95,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-a3-cs7-1-cs7.opus",
+      "note": 97,
+      "loNote": 98,
+      "hiNote": 98,
+      "rootNote": 97,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-a3-cs7-1-cs7.opus",
+      "note": 97,
+      "loNote": 99,
+      "hiNote": 99,
+      "rootNote": 97,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-a3-cs7-1-cs7.opus",
+      "note": 97,
+      "loNote": 100,
+      "hiNote": 100,
+      "rootNote": 97,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e4-e7-2-e7.opus",
+      "note": 100,
+      "loNote": 101,
+      "hiNote": 101,
+      "rootNote": 100,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e4-e7-2-e7.opus",
+      "note": 100,
+      "loNote": 102,
+      "hiNote": 102,
+      "rootNote": 100,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e4-e7-2-e7.opus",
+      "note": 100,
+      "loNote": 103,
+      "hiNote": 103,
+      "rootNote": 100,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e4-e7-2-e7.opus",
+      "note": 100,
+      "loNote": 104,
+      "hiNote": 104,
+      "rootNote": 100,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e4-e7-2-e7.opus",
+      "note": 100,
+      "loNote": 105,
+      "hiNote": 108,
+      "rootNote": 100,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-go-g4-1-g4.opus",
+      "note": 67,
+      "loNote": 67,
+      "hiNote": 67,
+      "rootNote": 67,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-go-g4-1-g4.opus",
+      "note": 67,
+      "loNote": 68,
+      "hiNote": 68,
+      "rootNote": 67,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-go-g4-1-g4.opus",
+      "note": 67,
+      "loNote": 69,
+      "hiNote": 69,
+      "rootNote": 67,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-go-g4-1-g4.opus",
+      "note": 67,
+      "loNote": 70,
+      "hiNote": 70,
+      "rootNote": 67,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g5-d5-4-d5.opus",
+      "note": 74,
+      "loNote": 71,
+      "hiNote": 71,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g5-d5-4-d5.opus",
+      "note": 74,
+      "loNote": 72,
+      "hiNote": 72,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g5-d5-4-d5.opus",
+      "note": 74,
+      "loNote": 73,
+      "hiNote": 73,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g5-d5-4-d5.opus",
+      "note": 74,
+      "loNote": 74,
+      "hiNote": 74,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g5-d5-4-d5.opus",
+      "note": 74,
+      "loNote": 75,
+      "hiNote": 75,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g5-d5-4-d5.opus",
+      "note": 74,
+      "loNote": 76,
+      "hiNote": 76,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g4-g5-2-g5.opus",
+      "note": 79,
+      "loNote": 77,
+      "hiNote": 77,
+      "rootNote": 79,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g4-g5-2-g5.opus",
+      "note": 79,
+      "loNote": 78,
+      "hiNote": 78,
+      "rootNote": 79,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g4-g5-2-g5.opus",
+      "note": 79,
+      "loNote": 79,
+      "hiNote": 79,
+      "rootNote": 79,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g4-g5-2-g5.opus",
+      "note": 79,
+      "loNote": 80,
+      "hiNote": 80,
+      "rootNote": 79,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-d5-a5-1-a5.opus",
+      "note": 81,
+      "loNote": 81,
+      "hiNote": 81,
+      "rootNote": 81,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-d5-a5-1-a5.opus",
+      "note": 81,
+      "loNote": 82,
+      "hiNote": 82,
+      "rootNote": 81,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-d5-a5-1-a5.opus",
+      "note": 81,
+      "loNote": 83,
+      "hiNote": 83,
+      "rootNote": 81,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g3-b5-2-b5.opus",
+      "note": 83,
+      "loNote": 84,
+      "hiNote": 84,
+      "rootNote": 83,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g3-b5-2-b5.opus",
+      "note": 83,
+      "loNote": 85,
+      "hiNote": 85,
+      "rootNote": 83,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g3-b5-2-b5.opus",
+      "note": 83,
+      "loNote": 86,
+      "hiNote": 86,
+      "rootNote": 83,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g3-b5-2-b5.opus",
+      "note": 83,
+      "loNote": 87,
+      "hiNote": 87,
+      "rootNote": 83,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-d4-d6-1-d6.opus",
+      "note": 86,
+      "loNote": 88,
+      "hiNote": 88,
+      "rootNote": 86,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-d4-d6-1-d6.opus",
+      "note": 86,
+      "loNote": 89,
+      "hiNote": 89,
+      "rootNote": 86,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-d4-d6-1-d6.opus",
+      "note": 86,
+      "loNote": 90,
+      "hiNote": 90,
+      "rootNote": 86,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-a4-a6-1-a6.opus",
+      "note": 93,
+      "loNote": 91,
+      "hiNote": 91,
+      "rootNote": 93,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-a4-a6-1-a6.opus",
+      "note": 93,
+      "loNote": 92,
+      "hiNote": 92,
+      "rootNote": 93,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-a4-a6-1-a6.opus",
+      "note": 93,
+      "loNote": 93,
+      "hiNote": 93,
+      "rootNote": 93,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-a4-a6-1-a6.opus",
+      "note": 93,
+      "loNote": 94,
+      "hiNote": 94,
+      "rootNote": 93,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-a3-cs7-1-cs7.opus",
+      "note": 97,
+      "loNote": 95,
+      "hiNote": 95,
+      "rootNote": 97,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-a3-cs7-1-cs7.opus",
+      "note": 97,
+      "loNote": 96,
+      "hiNote": 96,
+      "rootNote": 97,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-a3-cs7-1-cs7.opus",
+      "note": 97,
+      "loNote": 97,
+      "hiNote": 97,
+      "rootNote": 97,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-a3-cs7-1-cs7.opus",
+      "note": 97,
+      "loNote": 98,
+      "hiNote": 98,
+      "rootNote": 97,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-a3-cs7-1-cs7.opus",
+      "note": 97,
+      "loNote": 99,
+      "hiNote": 99,
+      "rootNote": 97,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e4-e7-2-e7.opus",
+      "note": 100,
+      "loNote": 100,
+      "hiNote": 100,
+      "rootNote": 100,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e4-e7-2-e7.opus",
+      "note": 100,
+      "loNote": 101,
+      "hiNote": 101,
+      "rootNote": 100,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e4-e7-2-e7.opus",
+      "note": 100,
+      "loNote": 102,
+      "hiNote": 102,
+      "rootNote": 100,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e4-e7-2-e7.opus",
+      "note": 100,
+      "loNote": 103,
+      "hiNote": 103,
+      "rootNote": 100,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e4-e7-2-e7.opus",
+      "note": 100,
+      "loNote": 104,
+      "hiNote": 104,
+      "rootNote": 100,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e4-e7-2-e7.opus",
+      "note": 100,
+      "loNote": 105,
+      "hiNote": 108,
+      "rootNote": 100,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-gs5-1-gs5.opus",
+      "note": 80,
+      "loNote": 79,
+      "hiNote": 79,
+      "rootNote": 80,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-gs5-1-gs5.opus",
+      "note": 80,
+      "loNote": 80,
+      "hiNote": 80,
+      "rootNote": 80,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-gs5-1-gs5.opus",
+      "note": 80,
+      "loNote": 81,
+      "hiNote": 81,
+      "rootNote": 80,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-b5-1-b5.opus",
+      "note": 83,
+      "loNote": 82,
+      "hiNote": 82,
+      "rootNote": 83,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-b5-1-b5.opus",
+      "note": 83,
+      "loNote": 83,
+      "hiNote": 83,
+      "rootNote": 83,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-c6-1-c6.opus",
+      "note": 84,
+      "loNote": 84,
+      "hiNote": 84,
+      "rootNote": 84,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-c6-1-c6.opus",
+      "note": 84,
+      "loNote": 85,
+      "hiNote": 85,
+      "rootNote": 84,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-ds6-1-ds6.opus",
+      "note": 87,
+      "loNote": 86,
+      "hiNote": 86,
+      "rootNote": 87,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-ds6-1-ds6.opus",
+      "note": 87,
+      "loNote": 87,
+      "hiNote": 87,
+      "rootNote": 87,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-e6-1-e6.opus",
+      "note": 88,
+      "loNote": 88,
+      "hiNote": 88,
+      "rootNote": 88,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-e6-2-e6.opus",
+      "note": 88,
+      "loNote": 89,
+      "hiNote": 89,
+      "rootNote": 88,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-e6-1-e6.opus",
+      "note": 88,
+      "loNote": 90,
+      "hiNote": 90,
+      "rootNote": 88,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-e6-2-e6.opus",
+      "note": 88,
+      "loNote": 91,
+      "hiNote": 91,
+      "rootNote": 88,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-e6-1-e6.opus",
+      "note": 88,
+      "loNote": 92,
+      "hiNote": 92,
+      "rootNote": 88,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-b6-1-b6.opus",
+      "note": 95,
+      "loNote": 93,
+      "hiNote": 93,
+      "rootNote": 95,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-b6-2-b6.opus",
+      "note": 95,
+      "loNote": 94,
+      "hiNote": 94,
+      "rootNote": 95,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-b6-1-b6.opus",
+      "note": 95,
+      "loNote": 95,
+      "hiNote": 95,
+      "rootNote": 95,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-cs7-1-cs7.opus",
+      "note": 97,
+      "loNote": 96,
+      "hiNote": 96,
+      "rootNote": 97,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-cs7-2-cs7.opus",
+      "note": 97,
+      "loNote": 97,
+      "hiNote": 97,
+      "rootNote": 97,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-d7-1-d7.opus",
+      "note": 98,
+      "loNote": 98,
+      "hiNote": 98,
+      "rootNote": 98,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-d7-2-d7.opus",
+      "note": 98,
+      "loNote": 99,
+      "hiNote": 99,
+      "rootNote": 98,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-gs7-2-gs7.opus",
+      "note": 104,
+      "loNote": 100,
+      "hiNote": 100,
+      "rootNote": 104,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-gs7-1-gs7.opus",
+      "note": 104,
+      "loNote": 101,
+      "hiNote": 101,
+      "rootNote": 104,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-gs7-2-gs7.opus",
+      "note": 104,
+      "loNote": 102,
+      "hiNote": 102,
+      "rootNote": 104,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-gs7-1-gs7.opus",
+      "note": 104,
+      "loNote": 103,
+      "hiNote": 103,
+      "rootNote": 104,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-gs7-2-gs7.opus",
+      "note": 104,
+      "loNote": 104,
+      "hiNote": 104,
+      "rootNote": 104,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-gs7-1-gs7.opus",
+      "note": 104,
+      "loNote": 105,
+      "hiNote": 108,
+      "rootNote": 104,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-go-g4-1-g4.opus",
+      "note": 67,
+      "loNote": 67,
+      "hiNote": 67,
+      "rootNote": 67,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-go-g4-1-g4.opus",
+      "note": 67,
+      "loNote": 68,
+      "hiNote": 68,
+      "rootNote": 67,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-go-g4-1-g4.opus",
+      "note": 67,
+      "loNote": 69,
+      "hiNote": 69,
+      "rootNote": 67,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-go-g4-1-g4.opus",
+      "note": 67,
+      "loNote": 70,
+      "hiNote": 70,
+      "rootNote": 67,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-do-d5-1d5.opus",
+      "note": 74,
+      "loNote": 71,
+      "hiNote": 71,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-do-d5-1d5.opus",
+      "note": 74,
+      "loNote": 72,
+      "hiNote": 72,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-do-d5-1d5.opus",
+      "note": 74,
+      "loNote": 73,
+      "hiNote": 73,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-do-d5-1d5.opus",
+      "note": 74,
+      "loNote": 74,
+      "hiNote": 74,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-do-d5-1d5.opus",
+      "note": 74,
+      "loNote": 75,
+      "hiNote": 75,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-do-d5-1d5.opus",
+      "note": 74,
+      "loNote": 76,
+      "hiNote": 76,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-do-d5-1d5.opus",
+      "note": 74,
+      "loNote": 77,
+      "hiNote": 77,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-ao-a5-2-a5.opus",
+      "note": 81,
+      "loNote": 78,
+      "hiNote": 78,
+      "rootNote": 81,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-ao-a5-2-a5.opus",
+      "note": 81,
+      "loNote": 79,
+      "hiNote": 79,
+      "rootNote": 81,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-ao-a5-2-a5.opus",
+      "note": 81,
+      "loNote": 80,
+      "hiNote": 80,
+      "rootNote": 81,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-ao-a5-2-a5.opus",
+      "note": 81,
+      "loNote": 81,
+      "hiNote": 81,
+      "rootNote": 81,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-ao-a5-2-a5.opus",
+      "note": 81,
+      "loNote": 82,
+      "hiNote": 82,
+      "rootNote": 81,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-ao-a5-2-a5.opus",
+      "note": 81,
+      "loNote": 83,
+      "hiNote": 83,
+      "rootNote": 81,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-eo-e6-1-e6.opus",
+      "note": 88,
+      "loNote": 84,
+      "hiNote": 84,
+      "rootNote": 88,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-eo-e6-1-e6.opus",
+      "note": 88,
+      "loNote": 85,
+      "hiNote": 85,
+      "rootNote": 88,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-eo-e6-1-e6.opus",
+      "note": 88,
+      "loNote": 86,
+      "hiNote": 86,
+      "rootNote": 88,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-eo-e6-1-e6.opus",
+      "note": 88,
+      "loNote": 87,
+      "hiNote": 87,
+      "rootNote": 88,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-eo-e6-1-e6.opus",
+      "note": 88,
+      "loNote": 88,
+      "hiNote": 88,
+      "rootNote": 88,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-eo-e6-1-e6.opus",
+      "note": 88,
+      "loNote": 89,
+      "hiNote": 89,
+      "rootNote": 88,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-eo-e6-1-e6.opus",
+      "note": 88,
+      "loNote": 90,
+      "hiNote": 90,
+      "rootNote": 88,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e5-b6-1-b6.opus",
+      "note": 95,
+      "loNote": 91,
+      "hiNote": 91,
+      "rootNote": 95,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e5-b6-1-b6.opus",
+      "note": 95,
+      "loNote": 92,
+      "hiNote": 92,
+      "rootNote": 95,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e5-b6-1-b6.opus",
+      "note": 95,
+      "loNote": 93,
+      "hiNote": 93,
+      "rootNote": 95,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e5-b6-1-b6.opus",
+      "note": 95,
+      "loNote": 94,
+      "hiNote": 94,
+      "rootNote": 95,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e5-b6-1-b6.opus",
+      "note": 95,
+      "loNote": 95,
+      "hiNote": 95,
+      "rootNote": 95,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e5-b6-1-b6.opus",
+      "note": 95,
+      "loNote": 96,
+      "hiNote": 96,
+      "rootNote": 95,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e5-b6-1-b6.opus",
+      "note": 95,
+      "loNote": 97,
+      "hiNote": 97,
+      "rootNote": 95,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-a3-cs7-1-cs7.opus",
+      "note": 97,
+      "loNote": 98,
+      "hiNote": 98,
+      "rootNote": 97,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-a3-cs7-1-cs7.opus",
+      "note": 97,
+      "loNote": 99,
+      "hiNote": 99,
+      "rootNote": 97,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-a3-cs7-1-cs7.opus",
+      "note": 97,
+      "loNote": 100,
+      "hiNote": 100,
+      "rootNote": 97,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e4-e7-2-e7.opus",
+      "note": 100,
+      "loNote": 101,
+      "hiNote": 101,
+      "rootNote": 100,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e4-e7-2-e7.opus",
+      "note": 100,
+      "loNote": 102,
+      "hiNote": 102,
+      "rootNote": 100,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e4-e7-2-e7.opus",
+      "note": 100,
+      "loNote": 103,
+      "hiNote": 103,
+      "rootNote": 100,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e4-e7-2-e7.opus",
+      "note": 100,
+      "loNote": 104,
+      "hiNote": 104,
+      "rootNote": 100,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e4-e7-2-e7.opus",
+      "note": 100,
+      "loNote": 105,
+      "hiNote": 108,
+      "rootNote": 100,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-go-g4-1-g4.opus",
+      "note": 67,
+      "loNote": 67,
+      "hiNote": 67,
+      "rootNote": 67,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-go-g4-1-g4.opus",
+      "note": 67,
+      "loNote": 68,
+      "hiNote": 68,
+      "rootNote": 67,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-go-g4-1-g4.opus",
+      "note": 67,
+      "loNote": 69,
+      "hiNote": 69,
+      "rootNote": 67,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-go-g4-1-g4.opus",
+      "note": 67,
+      "loNote": 70,
+      "hiNote": 70,
+      "rootNote": 67,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g5-d5-4-d5.opus",
+      "note": 74,
+      "loNote": 71,
+      "hiNote": 71,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g5-d5-4-d5.opus",
+      "note": 74,
+      "loNote": 72,
+      "hiNote": 72,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g5-d5-4-d5.opus",
+      "note": 74,
+      "loNote": 73,
+      "hiNote": 73,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g5-d5-4-d5.opus",
+      "note": 74,
+      "loNote": 74,
+      "hiNote": 74,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g5-d5-4-d5.opus",
+      "note": 74,
+      "loNote": 75,
+      "hiNote": 75,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g5-d5-4-d5.opus",
+      "note": 74,
+      "loNote": 76,
+      "hiNote": 76,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g4-g5-2-g5.opus",
+      "note": 79,
+      "loNote": 77,
+      "hiNote": 77,
+      "rootNote": 79,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g4-g5-2-g5.opus",
+      "note": 79,
+      "loNote": 78,
+      "hiNote": 78,
+      "rootNote": 79,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g4-g5-2-g5.opus",
+      "note": 79,
+      "loNote": 79,
+      "hiNote": 79,
+      "rootNote": 79,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g4-g5-2-g5.opus",
+      "note": 79,
+      "loNote": 80,
+      "hiNote": 80,
+      "rootNote": 79,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-d5-a5-1-a5.opus",
+      "note": 81,
+      "loNote": 81,
+      "hiNote": 81,
+      "rootNote": 81,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-d5-a5-1-a5.opus",
+      "note": 81,
+      "loNote": 82,
+      "hiNote": 82,
+      "rootNote": 81,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-d5-a5-1-a5.opus",
+      "note": 81,
+      "loNote": 83,
+      "hiNote": 83,
+      "rootNote": 81,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g3-b5-2-b5.opus",
+      "note": 83,
+      "loNote": 84,
+      "hiNote": 84,
+      "rootNote": 83,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g3-b5-2-b5.opus",
+      "note": 83,
+      "loNote": 85,
+      "hiNote": 85,
+      "rootNote": 83,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g3-b5-2-b5.opus",
+      "note": 83,
+      "loNote": 86,
+      "hiNote": 86,
+      "rootNote": 83,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g3-b5-2-b5.opus",
+      "note": 83,
+      "loNote": 87,
+      "hiNote": 87,
+      "rootNote": 83,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-d4-d6-1-d6.opus",
+      "note": 86,
+      "loNote": 88,
+      "hiNote": 88,
+      "rootNote": 86,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-d4-d6-1-d6.opus",
+      "note": 86,
+      "loNote": 89,
+      "hiNote": 89,
+      "rootNote": 86,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-d4-d6-1-d6.opus",
+      "note": 86,
+      "loNote": 90,
+      "hiNote": 90,
+      "rootNote": 86,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-a4-a6-1-a6.opus",
+      "note": 93,
+      "loNote": 91,
+      "hiNote": 91,
+      "rootNote": 93,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-a4-a6-1-a6.opus",
+      "note": 93,
+      "loNote": 92,
+      "hiNote": 92,
+      "rootNote": 93,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-a4-a6-1-a6.opus",
+      "note": 93,
+      "loNote": 93,
+      "hiNote": 93,
+      "rootNote": 93,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-a4-a6-1-a6.opus",
+      "note": 93,
+      "loNote": 94,
+      "hiNote": 94,
+      "rootNote": 93,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-a3-cs7-1-cs7.opus",
+      "note": 97,
+      "loNote": 95,
+      "hiNote": 95,
+      "rootNote": 97,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-a3-cs7-1-cs7.opus",
+      "note": 97,
+      "loNote": 96,
+      "hiNote": 96,
+      "rootNote": 97,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-a3-cs7-1-cs7.opus",
+      "note": 97,
+      "loNote": 97,
+      "hiNote": 97,
+      "rootNote": 97,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-a3-cs7-1-cs7.opus",
+      "note": 97,
+      "loNote": 98,
+      "hiNote": 98,
+      "rootNote": 97,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-a3-cs7-1-cs7.opus",
+      "note": 97,
+      "loNote": 99,
+      "hiNote": 99,
+      "rootNote": 97,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e4-e7-2-e7.opus",
+      "note": 100,
+      "loNote": 100,
+      "hiNote": 100,
+      "rootNote": 100,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e4-e7-2-e7.opus",
+      "note": 100,
+      "loNote": 101,
+      "hiNote": 101,
+      "rootNote": 100,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e4-e7-2-e7.opus",
+      "note": 100,
+      "loNote": 102,
+      "hiNote": 102,
+      "rootNote": 100,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e4-e7-2-e7.opus",
+      "note": 100,
+      "loNote": 103,
+      "hiNote": 103,
+      "rootNote": 100,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e4-e7-2-e7.opus",
+      "note": 100,
+      "loNote": 104,
+      "hiNote": 104,
+      "rootNote": 100,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e4-e7-2-e7.opus",
+      "note": 100,
+      "loNote": 105,
+      "hiNote": 108,
+      "rootNote": 100,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-gs5-1-gs5.opus",
+      "note": 80,
+      "loNote": 79,
+      "hiNote": 79,
+      "rootNote": 80,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-gs5-1-gs5.opus",
+      "note": 80,
+      "loNote": 80,
+      "hiNote": 80,
+      "rootNote": 80,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-gs5-1-gs5.opus",
+      "note": 80,
+      "loNote": 81,
+      "hiNote": 81,
+      "rootNote": 80,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-b5-1-b5.opus",
+      "note": 83,
+      "loNote": 82,
+      "hiNote": 82,
+      "rootNote": 83,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-b5-1-b5.opus",
+      "note": 83,
+      "loNote": 83,
+      "hiNote": 83,
+      "rootNote": 83,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-c6-1-c6.opus",
+      "note": 84,
+      "loNote": 84,
+      "hiNote": 84,
+      "rootNote": 84,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-c6-1-c6.opus",
+      "note": 84,
+      "loNote": 85,
+      "hiNote": 85,
+      "rootNote": 84,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-ds6-1-ds6.opus",
+      "note": 87,
+      "loNote": 86,
+      "hiNote": 86,
+      "rootNote": 87,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-ds6-1-ds6.opus",
+      "note": 87,
+      "loNote": 87,
+      "hiNote": 87,
+      "rootNote": 87,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-e6-1-e6.opus",
+      "note": 88,
+      "loNote": 88,
+      "hiNote": 88,
+      "rootNote": 88,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-e6-2-e6.opus",
+      "note": 88,
+      "loNote": 89,
+      "hiNote": 89,
+      "rootNote": 88,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-e6-1-e6.opus",
+      "note": 88,
+      "loNote": 90,
+      "hiNote": 90,
+      "rootNote": 88,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-e6-2-e6.opus",
+      "note": 88,
+      "loNote": 91,
+      "hiNote": 91,
+      "rootNote": 88,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-e6-1-e6.opus",
+      "note": 88,
+      "loNote": 92,
+      "hiNote": 92,
+      "rootNote": 88,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-b6-1-b6.opus",
+      "note": 95,
+      "loNote": 93,
+      "hiNote": 93,
+      "rootNote": 95,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-b6-2-b6.opus",
+      "note": 95,
+      "loNote": 94,
+      "hiNote": 94,
+      "rootNote": 95,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-b6-1-b6.opus",
+      "note": 95,
+      "loNote": 95,
+      "hiNote": 95,
+      "rootNote": 95,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-cs7-1-cs7.opus",
+      "note": 97,
+      "loNote": 96,
+      "hiNote": 96,
+      "rootNote": 97,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-cs7-2-cs7.opus",
+      "note": 97,
+      "loNote": 97,
+      "hiNote": 97,
+      "rootNote": 97,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-d7-1-d7.opus",
+      "note": 98,
+      "loNote": 98,
+      "hiNote": 98,
+      "rootNote": 98,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-d7-2-d7.opus",
+      "note": 98,
+      "loNote": 99,
+      "hiNote": 99,
+      "rootNote": 98,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-gs7-2-gs7.opus",
+      "note": 104,
+      "loNote": 100,
+      "hiNote": 100,
+      "rootNote": 104,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-gs7-1-gs7.opus",
+      "note": 104,
+      "loNote": 101,
+      "hiNote": 101,
+      "rootNote": 104,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-gs7-2-gs7.opus",
+      "note": 104,
+      "loNote": 102,
+      "hiNote": 102,
+      "rootNote": 104,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-gs7-1-gs7.opus",
+      "note": 104,
+      "loNote": 103,
+      "hiNote": 103,
+      "rootNote": 104,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-gs7-2-gs7.opus",
+      "note": 104,
+      "loNote": 104,
+      "hiNote": 104,
+      "rootNote": 104,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-gs7-1-gs7.opus",
+      "note": 104,
+      "loNote": 105,
+      "hiNote": 108,
+      "rootNote": 104,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-b5-1-b5.opus",
+      "note": 83,
+      "loNote": 60,
+      "hiNote": 60,
+      "rootNote": 83,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-go-g4-1-g4.opus",
+      "note": 67,
+      "loNote": 67,
+      "hiNote": 67,
+      "rootNote": 67,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-go-g4-1-g4.opus",
+      "note": 67,
+      "loNote": 68,
+      "hiNote": 68,
+      "rootNote": 67,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-go-g4-1-g4.opus",
+      "note": 67,
+      "loNote": 69,
+      "hiNote": 69,
+      "rootNote": 67,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-go-g4-1-g4.opus",
+      "note": 67,
+      "loNote": 70,
+      "hiNote": 70,
+      "rootNote": 67,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-do-d5-1d5.opus",
+      "note": 74,
+      "loNote": 71,
+      "hiNote": 71,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-do-d5-1d5.opus",
+      "note": 74,
+      "loNote": 72,
+      "hiNote": 72,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-do-d5-1d5.opus",
+      "note": 74,
+      "loNote": 73,
+      "hiNote": 73,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-do-d5-1d5.opus",
+      "note": 74,
+      "loNote": 74,
+      "hiNote": 74,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-do-d5-1d5.opus",
+      "note": 74,
+      "loNote": 75,
+      "hiNote": 75,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-do-d5-1d5.opus",
+      "note": 74,
+      "loNote": 76,
+      "hiNote": 76,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-do-d5-1d5.opus",
+      "note": 74,
+      "loNote": 77,
+      "hiNote": 77,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-ao-a5-2-a5.opus",
+      "note": 81,
+      "loNote": 78,
+      "hiNote": 78,
+      "rootNote": 81,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-ao-a5-2-a5.opus",
+      "note": 81,
+      "loNote": 79,
+      "hiNote": 79,
+      "rootNote": 81,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-ao-a5-2-a5.opus",
+      "note": 81,
+      "loNote": 80,
+      "hiNote": 80,
+      "rootNote": 81,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-ao-a5-2-a5.opus",
+      "note": 81,
+      "loNote": 81,
+      "hiNote": 81,
+      "rootNote": 81,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-ao-a5-2-a5.opus",
+      "note": 81,
+      "loNote": 82,
+      "hiNote": 82,
+      "rootNote": 81,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-ao-a5-2-a5.opus",
+      "note": 81,
+      "loNote": 83,
+      "hiNote": 83,
+      "rootNote": 81,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-eo-e6-1-e6.opus",
+      "note": 88,
+      "loNote": 84,
+      "hiNote": 84,
+      "rootNote": 88,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-eo-e6-1-e6.opus",
+      "note": 88,
+      "loNote": 85,
+      "hiNote": 85,
+      "rootNote": 88,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-eo-e6-1-e6.opus",
+      "note": 88,
+      "loNote": 86,
+      "hiNote": 86,
+      "rootNote": 88,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-eo-e6-1-e6.opus",
+      "note": 88,
+      "loNote": 87,
+      "hiNote": 87,
+      "rootNote": 88,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-eo-e6-1-e6.opus",
+      "note": 88,
+      "loNote": 88,
+      "hiNote": 88,
+      "rootNote": 88,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-eo-e6-1-e6.opus",
+      "note": 88,
+      "loNote": 89,
+      "hiNote": 89,
+      "rootNote": 88,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-eo-e6-1-e6.opus",
+      "note": 88,
+      "loNote": 90,
+      "hiNote": 90,
+      "rootNote": 88,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e5-b6-1-b6.opus",
+      "note": 95,
+      "loNote": 91,
+      "hiNote": 91,
+      "rootNote": 95,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e5-b6-1-b6.opus",
+      "note": 95,
+      "loNote": 92,
+      "hiNote": 92,
+      "rootNote": 95,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e5-b6-1-b6.opus",
+      "note": 95,
+      "loNote": 93,
+      "hiNote": 93,
+      "rootNote": 95,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e5-b6-1-b6.opus",
+      "note": 95,
+      "loNote": 94,
+      "hiNote": 94,
+      "rootNote": 95,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e5-b6-1-b6.opus",
+      "note": 95,
+      "loNote": 95,
+      "hiNote": 95,
+      "rootNote": 95,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e5-b6-1-b6.opus",
+      "note": 95,
+      "loNote": 96,
+      "hiNote": 96,
+      "rootNote": 95,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e5-b6-1-b6.opus",
+      "note": 95,
+      "loNote": 97,
+      "hiNote": 97,
+      "rootNote": 95,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-a3-cs7-1-cs7.opus",
+      "note": 97,
+      "loNote": 98,
+      "hiNote": 98,
+      "rootNote": 97,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-a3-cs7-1-cs7.opus",
+      "note": 97,
+      "loNote": 99,
+      "hiNote": 99,
+      "rootNote": 97,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-a3-cs7-1-cs7.opus",
+      "note": 97,
+      "loNote": 100,
+      "hiNote": 100,
+      "rootNote": 97,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e4-e7-2-e7.opus",
+      "note": 100,
+      "loNote": 101,
+      "hiNote": 101,
+      "rootNote": 100,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e4-e7-2-e7.opus",
+      "note": 100,
+      "loNote": 102,
+      "hiNote": 102,
+      "rootNote": 100,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e4-e7-2-e7.opus",
+      "note": 100,
+      "loNote": 103,
+      "hiNote": 103,
+      "rootNote": 100,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e4-e7-2-e7.opus",
+      "note": 100,
+      "loNote": 104,
+      "hiNote": 104,
+      "rootNote": 100,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e4-e7-2-e7.opus",
+      "note": 100,
+      "loNote": 105,
+      "hiNote": 108,
+      "rootNote": 100,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-go-g4-1-g4.opus",
+      "note": 67,
+      "loNote": 67,
+      "hiNote": 67,
+      "rootNote": 67,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-go-g4-1-g4.opus",
+      "note": 67,
+      "loNote": 68,
+      "hiNote": 68,
+      "rootNote": 67,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-go-g4-1-g4.opus",
+      "note": 67,
+      "loNote": 69,
+      "hiNote": 69,
+      "rootNote": 67,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-go-g4-1-g4.opus",
+      "note": 67,
+      "loNote": 70,
+      "hiNote": 70,
+      "rootNote": 67,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g5-d5-4-d5.opus",
+      "note": 74,
+      "loNote": 71,
+      "hiNote": 71,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g5-d5-4-d5.opus",
+      "note": 74,
+      "loNote": 72,
+      "hiNote": 72,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g5-d5-4-d5.opus",
+      "note": 74,
+      "loNote": 73,
+      "hiNote": 73,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g5-d5-4-d5.opus",
+      "note": 74,
+      "loNote": 74,
+      "hiNote": 74,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g5-d5-4-d5.opus",
+      "note": 74,
+      "loNote": 75,
+      "hiNote": 75,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g5-d5-4-d5.opus",
+      "note": 74,
+      "loNote": 76,
+      "hiNote": 76,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g4-g5-2-g5.opus",
+      "note": 79,
+      "loNote": 77,
+      "hiNote": 77,
+      "rootNote": 79,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g4-g5-2-g5.opus",
+      "note": 79,
+      "loNote": 78,
+      "hiNote": 78,
+      "rootNote": 79,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g4-g5-2-g5.opus",
+      "note": 79,
+      "loNote": 79,
+      "hiNote": 79,
+      "rootNote": 79,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g4-g5-2-g5.opus",
+      "note": 79,
+      "loNote": 80,
+      "hiNote": 80,
+      "rootNote": 79,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-d5-a5-1-a5.opus",
+      "note": 81,
+      "loNote": 81,
+      "hiNote": 81,
+      "rootNote": 81,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-d5-a5-1-a5.opus",
+      "note": 81,
+      "loNote": 82,
+      "hiNote": 82,
+      "rootNote": 81,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-d5-a5-1-a5.opus",
+      "note": 81,
+      "loNote": 83,
+      "hiNote": 83,
+      "rootNote": 81,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g3-b5-2-b5.opus",
+      "note": 83,
+      "loNote": 84,
+      "hiNote": 84,
+      "rootNote": 83,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g3-b5-2-b5.opus",
+      "note": 83,
+      "loNote": 85,
+      "hiNote": 85,
+      "rootNote": 83,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g3-b5-2-b5.opus",
+      "note": 83,
+      "loNote": 86,
+      "hiNote": 86,
+      "rootNote": 83,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g3-b5-2-b5.opus",
+      "note": 83,
+      "loNote": 87,
+      "hiNote": 87,
+      "rootNote": 83,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-d4-d6-1-d6.opus",
+      "note": 86,
+      "loNote": 88,
+      "hiNote": 88,
+      "rootNote": 86,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-d4-d6-1-d6.opus",
+      "note": 86,
+      "loNote": 89,
+      "hiNote": 89,
+      "rootNote": 86,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-d4-d6-1-d6.opus",
+      "note": 86,
+      "loNote": 90,
+      "hiNote": 90,
+      "rootNote": 86,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-a4-a6-1-a6.opus",
+      "note": 93,
+      "loNote": 91,
+      "hiNote": 91,
+      "rootNote": 93,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-a4-a6-1-a6.opus",
+      "note": 93,
+      "loNote": 92,
+      "hiNote": 92,
+      "rootNote": 93,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-a4-a6-1-a6.opus",
+      "note": 93,
+      "loNote": 93,
+      "hiNote": 93,
+      "rootNote": 93,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-a4-a6-1-a6.opus",
+      "note": 93,
+      "loNote": 94,
+      "hiNote": 94,
+      "rootNote": 93,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-a3-cs7-1-cs7.opus",
+      "note": 97,
+      "loNote": 95,
+      "hiNote": 95,
+      "rootNote": 97,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-a3-cs7-1-cs7.opus",
+      "note": 97,
+      "loNote": 96,
+      "hiNote": 96,
+      "rootNote": 97,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-a3-cs7-1-cs7.opus",
+      "note": 97,
+      "loNote": 97,
+      "hiNote": 97,
+      "rootNote": 97,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-a3-cs7-1-cs7.opus",
+      "note": 97,
+      "loNote": 98,
+      "hiNote": 98,
+      "rootNote": 97,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-a3-cs7-1-cs7.opus",
+      "note": 97,
+      "loNote": 99,
+      "hiNote": 99,
+      "rootNote": 97,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e4-e7-2-e7.opus",
+      "note": 100,
+      "loNote": 100,
+      "hiNote": 100,
+      "rootNote": 100,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e4-e7-2-e7.opus",
+      "note": 100,
+      "loNote": 101,
+      "hiNote": 101,
+      "rootNote": 100,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e4-e7-2-e7.opus",
+      "note": 100,
+      "loNote": 102,
+      "hiNote": 102,
+      "rootNote": 100,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e4-e7-2-e7.opus",
+      "note": 100,
+      "loNote": 103,
+      "hiNote": 103,
+      "rootNote": 100,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e4-e7-2-e7.opus",
+      "note": 100,
+      "loNote": 104,
+      "hiNote": 104,
+      "rootNote": 100,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e4-e7-2-e7.opus",
+      "note": 100,
+      "loNote": 105,
+      "hiNote": 108,
+      "rootNote": 100,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-gs5-1-gs5.opus",
+      "note": 80,
+      "loNote": 79,
+      "hiNote": 79,
+      "rootNote": 80,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-gs5-1-gs5.opus",
+      "note": 80,
+      "loNote": 80,
+      "hiNote": 80,
+      "rootNote": 80,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-gs5-1-gs5.opus",
+      "note": 80,
+      "loNote": 81,
+      "hiNote": 81,
+      "rootNote": 80,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-b5-1-b5.opus",
+      "note": 83,
+      "loNote": 82,
+      "hiNote": 82,
+      "rootNote": 83,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-b5-1-b5.opus",
+      "note": 83,
+      "loNote": 83,
+      "hiNote": 83,
+      "rootNote": 83,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-c6-1-c6.opus",
+      "note": 84,
+      "loNote": 84,
+      "hiNote": 84,
+      "rootNote": 84,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-c6-1-c6.opus",
+      "note": 84,
+      "loNote": 85,
+      "hiNote": 85,
+      "rootNote": 84,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-ds6-1-ds6.opus",
+      "note": 87,
+      "loNote": 86,
+      "hiNote": 86,
+      "rootNote": 87,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-ds6-1-ds6.opus",
+      "note": 87,
+      "loNote": 87,
+      "hiNote": 87,
+      "rootNote": 87,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-e6-1-e6.opus",
+      "note": 88,
+      "loNote": 88,
+      "hiNote": 88,
+      "rootNote": 88,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-e6-2-e6.opus",
+      "note": 88,
+      "loNote": 89,
+      "hiNote": 89,
+      "rootNote": 88,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-e6-1-e6.opus",
+      "note": 88,
+      "loNote": 90,
+      "hiNote": 90,
+      "rootNote": 88,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-e6-2-e6.opus",
+      "note": 88,
+      "loNote": 91,
+      "hiNote": 91,
+      "rootNote": 88,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-e6-1-e6.opus",
+      "note": 88,
+      "loNote": 92,
+      "hiNote": 92,
+      "rootNote": 88,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-b6-1-b6.opus",
+      "note": 95,
+      "loNote": 93,
+      "hiNote": 93,
+      "rootNote": 95,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-b6-2-b6.opus",
+      "note": 95,
+      "loNote": 94,
+      "hiNote": 94,
+      "rootNote": 95,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-b6-1-b6.opus",
+      "note": 95,
+      "loNote": 95,
+      "hiNote": 95,
+      "rootNote": 95,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-cs7-1-cs7.opus",
+      "note": 97,
+      "loNote": 96,
+      "hiNote": 96,
+      "rootNote": 97,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-cs7-2-cs7.opus",
+      "note": 97,
+      "loNote": 97,
+      "hiNote": 97,
+      "rootNote": 97,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-d7-1-d7.opus",
+      "note": 98,
+      "loNote": 98,
+      "hiNote": 98,
+      "rootNote": 98,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-d7-2-d7.opus",
+      "note": 98,
+      "loNote": 99,
+      "hiNote": 99,
+      "rootNote": 98,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-gs7-2-gs7.opus",
+      "note": 104,
+      "loNote": 100,
+      "hiNote": 100,
+      "rootNote": 104,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-gs7-1-gs7.opus",
+      "note": 104,
+      "loNote": 101,
+      "hiNote": 101,
+      "rootNote": 104,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-gs7-2-gs7.opus",
+      "note": 104,
+      "loNote": 102,
+      "hiNote": 102,
+      "rootNote": 104,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-gs7-1-gs7.opus",
+      "note": 104,
+      "loNote": 103,
+      "hiNote": 103,
+      "rootNote": 104,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-gs7-2-gs7.opus",
+      "note": 104,
+      "loNote": 104,
+      "hiNote": 104,
+      "rootNote": 104,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-gs7-1-gs7.opus",
+      "note": 104,
+      "loNote": 105,
+      "hiNote": 108,
+      "rootNote": 104,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-go-g4-1-g4.opus",
+      "note": 67,
+      "loNote": 67,
+      "hiNote": 67,
+      "rootNote": 67,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-go-g4-1-g4.opus",
+      "note": 67,
+      "loNote": 68,
+      "hiNote": 68,
+      "rootNote": 67,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-go-g4-1-g4.opus",
+      "note": 67,
+      "loNote": 69,
+      "hiNote": 69,
+      "rootNote": 67,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-go-g4-1-g4.opus",
+      "note": 67,
+      "loNote": 70,
+      "hiNote": 70,
+      "rootNote": 67,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-do-d5-1d5.opus",
+      "note": 74,
+      "loNote": 71,
+      "hiNote": 71,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-do-d5-1d5.opus",
+      "note": 74,
+      "loNote": 72,
+      "hiNote": 72,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-do-d5-1d5.opus",
+      "note": 74,
+      "loNote": 73,
+      "hiNote": 73,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-do-d5-1d5.opus",
+      "note": 74,
+      "loNote": 74,
+      "hiNote": 74,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-do-d5-1d5.opus",
+      "note": 74,
+      "loNote": 75,
+      "hiNote": 75,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-do-d5-1d5.opus",
+      "note": 74,
+      "loNote": 76,
+      "hiNote": 76,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-do-d5-1d5.opus",
+      "note": 74,
+      "loNote": 77,
+      "hiNote": 77,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-ao-a5-2-a5.opus",
+      "note": 81,
+      "loNote": 78,
+      "hiNote": 78,
+      "rootNote": 81,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-ao-a5-2-a5.opus",
+      "note": 81,
+      "loNote": 79,
+      "hiNote": 79,
+      "rootNote": 81,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-ao-a5-2-a5.opus",
+      "note": 81,
+      "loNote": 80,
+      "hiNote": 80,
+      "rootNote": 81,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-ao-a5-2-a5.opus",
+      "note": 81,
+      "loNote": 81,
+      "hiNote": 81,
+      "rootNote": 81,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-ao-a5-2-a5.opus",
+      "note": 81,
+      "loNote": 82,
+      "hiNote": 82,
+      "rootNote": 81,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-ao-a5-2-a5.opus",
+      "note": 81,
+      "loNote": 83,
+      "hiNote": 83,
+      "rootNote": 81,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-eo-e6-1-e6.opus",
+      "note": 88,
+      "loNote": 84,
+      "hiNote": 84,
+      "rootNote": 88,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-eo-e6-1-e6.opus",
+      "note": 88,
+      "loNote": 85,
+      "hiNote": 85,
+      "rootNote": 88,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-eo-e6-1-e6.opus",
+      "note": 88,
+      "loNote": 86,
+      "hiNote": 86,
+      "rootNote": 88,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-eo-e6-1-e6.opus",
+      "note": 88,
+      "loNote": 87,
+      "hiNote": 87,
+      "rootNote": 88,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-eo-e6-1-e6.opus",
+      "note": 88,
+      "loNote": 88,
+      "hiNote": 88,
+      "rootNote": 88,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-eo-e6-1-e6.opus",
+      "note": 88,
+      "loNote": 89,
+      "hiNote": 89,
+      "rootNote": 88,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-eo-e6-1-e6.opus",
+      "note": 88,
+      "loNote": 90,
+      "hiNote": 90,
+      "rootNote": 88,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e5-b6-1-b6.opus",
+      "note": 95,
+      "loNote": 91,
+      "hiNote": 91,
+      "rootNote": 95,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e5-b6-1-b6.opus",
+      "note": 95,
+      "loNote": 92,
+      "hiNote": 92,
+      "rootNote": 95,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e5-b6-1-b6.opus",
+      "note": 95,
+      "loNote": 93,
+      "hiNote": 93,
+      "rootNote": 95,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e5-b6-1-b6.opus",
+      "note": 95,
+      "loNote": 94,
+      "hiNote": 94,
+      "rootNote": 95,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e5-b6-1-b6.opus",
+      "note": 95,
+      "loNote": 95,
+      "hiNote": 95,
+      "rootNote": 95,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e5-b6-1-b6.opus",
+      "note": 95,
+      "loNote": 96,
+      "hiNote": 96,
+      "rootNote": 95,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e5-b6-1-b6.opus",
+      "note": 95,
+      "loNote": 97,
+      "hiNote": 97,
+      "rootNote": 95,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-a3-cs7-1-cs7.opus",
+      "note": 97,
+      "loNote": 98,
+      "hiNote": 98,
+      "rootNote": 97,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-a3-cs7-1-cs7.opus",
+      "note": 97,
+      "loNote": 99,
+      "hiNote": 99,
+      "rootNote": 97,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-a3-cs7-1-cs7.opus",
+      "note": 97,
+      "loNote": 100,
+      "hiNote": 100,
+      "rootNote": 97,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e4-e7-2-e7.opus",
+      "note": 100,
+      "loNote": 101,
+      "hiNote": 101,
+      "rootNote": 100,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e4-e7-2-e7.opus",
+      "note": 100,
+      "loNote": 102,
+      "hiNote": 102,
+      "rootNote": 100,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e4-e7-2-e7.opus",
+      "note": 100,
+      "loNote": 103,
+      "hiNote": 103,
+      "rootNote": 100,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e4-e7-2-e7.opus",
+      "note": 100,
+      "loNote": 104,
+      "hiNote": 104,
+      "rootNote": 100,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e4-e7-2-e7.opus",
+      "note": 100,
+      "loNote": 105,
+      "hiNote": 108,
+      "rootNote": 100,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-go-g4-1-g4.opus",
+      "note": 67,
+      "loNote": 67,
+      "hiNote": 67,
+      "rootNote": 67,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-go-g4-1-g4.opus",
+      "note": 67,
+      "loNote": 68,
+      "hiNote": 68,
+      "rootNote": 67,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-go-g4-1-g4.opus",
+      "note": 67,
+      "loNote": 69,
+      "hiNote": 69,
+      "rootNote": 67,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-go-g4-1-g4.opus",
+      "note": 67,
+      "loNote": 70,
+      "hiNote": 70,
+      "rootNote": 67,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g5-d5-4-d5.opus",
+      "note": 74,
+      "loNote": 71,
+      "hiNote": 71,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g5-d5-4-d5.opus",
+      "note": 74,
+      "loNote": 72,
+      "hiNote": 72,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g5-d5-4-d5.opus",
+      "note": 74,
+      "loNote": 73,
+      "hiNote": 73,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g5-d5-4-d5.opus",
+      "note": 74,
+      "loNote": 74,
+      "hiNote": 74,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g5-d5-4-d5.opus",
+      "note": 74,
+      "loNote": 75,
+      "hiNote": 75,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g5-d5-4-d5.opus",
+      "note": 74,
+      "loNote": 76,
+      "hiNote": 76,
+      "rootNote": 74,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g4-g5-2-g5.opus",
+      "note": 79,
+      "loNote": 77,
+      "hiNote": 77,
+      "rootNote": 79,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g4-g5-2-g5.opus",
+      "note": 79,
+      "loNote": 78,
+      "hiNote": 78,
+      "rootNote": 79,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g4-g5-2-g5.opus",
+      "note": 79,
+      "loNote": 79,
+      "hiNote": 79,
+      "rootNote": 79,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g4-g5-2-g5.opus",
+      "note": 79,
+      "loNote": 80,
+      "hiNote": 80,
+      "rootNote": 79,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-d5-a5-1-a5.opus",
+      "note": 81,
+      "loNote": 81,
+      "hiNote": 81,
+      "rootNote": 81,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-d5-a5-1-a5.opus",
+      "note": 81,
+      "loNote": 82,
+      "hiNote": 82,
+      "rootNote": 81,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-d5-a5-1-a5.opus",
+      "note": 81,
+      "loNote": 83,
+      "hiNote": 83,
+      "rootNote": 81,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g3-b5-2-b5.opus",
+      "note": 83,
+      "loNote": 84,
+      "hiNote": 84,
+      "rootNote": 83,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g3-b5-2-b5.opus",
+      "note": 83,
+      "loNote": 85,
+      "hiNote": 85,
+      "rootNote": 83,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g3-b5-2-b5.opus",
+      "note": 83,
+      "loNote": 86,
+      "hiNote": 86,
+      "rootNote": 83,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns1-g3-b5-2-b5.opus",
+      "note": 83,
+      "loNote": 87,
+      "hiNote": 87,
+      "rootNote": 83,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-d4-d6-1-d6.opus",
+      "note": 86,
+      "loNote": 88,
+      "hiNote": 88,
+      "rootNote": 86,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-d4-d6-1-d6.opus",
+      "note": 86,
+      "loNote": 89,
+      "hiNote": 89,
+      "rootNote": 86,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns2-d4-d6-1-d6.opus",
+      "note": 86,
+      "loNote": 90,
+      "hiNote": 90,
+      "rootNote": 86,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-a4-a6-1-a6.opus",
+      "note": 93,
+      "loNote": 91,
+      "hiNote": 91,
+      "rootNote": 93,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-a4-a6-1-a6.opus",
+      "note": 93,
+      "loNote": 92,
+      "hiNote": 92,
+      "rootNote": 93,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-a4-a6-1-a6.opus",
+      "note": 93,
+      "loNote": 93,
+      "hiNote": 93,
+      "rootNote": 93,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-a4-a6-1-a6.opus",
+      "note": 93,
+      "loNote": 94,
+      "hiNote": 94,
+      "rootNote": 93,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-a3-cs7-1-cs7.opus",
+      "note": 97,
+      "loNote": 95,
+      "hiNote": 95,
+      "rootNote": 97,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-a3-cs7-1-cs7.opus",
+      "note": 97,
+      "loNote": 96,
+      "hiNote": 96,
+      "rootNote": 97,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-a3-cs7-1-cs7.opus",
+      "note": 97,
+      "loNote": 97,
+      "hiNote": 97,
+      "rootNote": 97,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-a3-cs7-1-cs7.opus",
+      "note": 97,
+      "loNote": 98,
+      "hiNote": 98,
+      "rootNote": 97,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns3-a3-cs7-1-cs7.opus",
+      "note": 97,
+      "loNote": 99,
+      "hiNote": 99,
+      "rootNote": 97,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e4-e7-2-e7.opus",
+      "note": 100,
+      "loNote": 100,
+      "hiNote": 100,
+      "rootNote": 100,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e4-e7-2-e7.opus",
+      "note": 100,
+      "loNote": 101,
+      "hiNote": 101,
+      "rootNote": 100,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e4-e7-2-e7.opus",
+      "note": 100,
+      "loNote": 102,
+      "hiNote": 102,
+      "rootNote": 100,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e4-e7-2-e7.opus",
+      "note": 100,
+      "loNote": 103,
+      "hiNote": 103,
+      "rootNote": 100,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e4-e7-2-e7.opus",
+      "note": 100,
+      "loNote": 104,
+      "hiNote": 104,
+      "rootNote": 100,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hmns4-e4-e7-2-e7.opus",
+      "note": 100,
+      "loNote": 105,
+      "hiNote": 108,
+      "rootNote": 100,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-gs5-1-gs5.opus",
+      "note": 80,
+      "loNote": 79,
+      "hiNote": 79,
+      "rootNote": 80,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-gs5-1-gs5.opus",
+      "note": 80,
+      "loNote": 80,
+      "hiNote": 80,
+      "rootNote": 80,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-gs5-1-gs5.opus",
+      "note": 80,
+      "loNote": 81,
+      "hiNote": 81,
+      "rootNote": 80,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-b5-1-b5.opus",
+      "note": 83,
+      "loNote": 82,
+      "hiNote": 82,
+      "rootNote": 83,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-b5-1-b5.opus",
+      "note": 83,
+      "loNote": 83,
+      "hiNote": 83,
+      "rootNote": 83,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-c6-1-c6.opus",
+      "note": 84,
+      "loNote": 84,
+      "hiNote": 84,
+      "rootNote": 84,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-c6-1-c6.opus",
+      "note": 84,
+      "loNote": 85,
+      "hiNote": 85,
+      "rootNote": 84,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-ds6-1-ds6.opus",
+      "note": 87,
+      "loNote": 86,
+      "hiNote": 86,
+      "rootNote": 87,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-ds6-1-ds6.opus",
+      "note": 87,
+      "loNote": 87,
+      "hiNote": 87,
+      "rootNote": 87,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-e6-1-e6.opus",
+      "note": 88,
+      "loNote": 88,
+      "hiNote": 88,
+      "rootNote": 88,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-e6-2-e6.opus",
+      "note": 88,
+      "loNote": 89,
+      "hiNote": 89,
+      "rootNote": 88,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-e6-1-e6.opus",
+      "note": 88,
+      "loNote": 90,
+      "hiNote": 90,
+      "rootNote": 88,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-e6-2-e6.opus",
+      "note": 88,
+      "loNote": 91,
+      "hiNote": 91,
+      "rootNote": 88,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-e6-1-e6.opus",
+      "note": 88,
+      "loNote": 92,
+      "hiNote": 92,
+      "rootNote": 88,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-b6-1-b6.opus",
+      "note": 95,
+      "loNote": 93,
+      "hiNote": 93,
+      "rootNote": 95,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-b6-2-b6.opus",
+      "note": 95,
+      "loNote": 94,
+      "hiNote": 94,
+      "rootNote": 95,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-b6-1-b6.opus",
+      "note": 95,
+      "loNote": 95,
+      "hiNote": 95,
+      "rootNote": 95,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-cs7-1-cs7.opus",
+      "note": 97,
+      "loNote": 96,
+      "hiNote": 96,
+      "rootNote": 97,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-cs7-2-cs7.opus",
+      "note": 97,
+      "loNote": 97,
+      "hiNote": 97,
+      "rootNote": 97,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-d7-1-d7.opus",
+      "note": 98,
+      "loNote": 98,
+      "hiNote": 98,
+      "rootNote": 98,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-d7-2-d7.opus",
+      "note": 98,
+      "loNote": 99,
+      "hiNote": 99,
+      "rootNote": 98,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-gs7-2-gs7.opus",
+      "note": 104,
+      "loNote": 100,
+      "hiNote": 100,
+      "rootNote": 104,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-gs7-1-gs7.opus",
+      "note": 104,
+      "loNote": 101,
+      "hiNote": 101,
+      "rootNote": 104,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-gs7-2-gs7.opus",
+      "note": 104,
+      "loNote": 102,
+      "hiNote": 102,
+      "rootNote": 104,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-gs7-1-gs7.opus",
+      "note": 104,
+      "loNote": 103,
+      "hiNote": 103,
+      "rootNote": 104,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-gs7-2-gs7.opus",
+      "note": 104,
+      "loNote": 104,
+      "hiNote": 104,
+      "rootNote": 104,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    },
+    {
+      "filename": "v2hma-gs7-1-gs7.opus",
+      "note": 104,
+      "loNote": 105,
+      "hiNote": 108,
+      "rootNote": 104,
+      "loVelocity": 0,
+      "hiVelocity": 127,
+      "roundRobin": 1
+    }
+  ],
+  "generatedAt": "2026-07-28T06:07:13Z"
+}
